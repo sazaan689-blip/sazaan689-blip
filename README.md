@@ -1,11 +1,11 @@
 # Hello 👋
 
-I’m exploring Python, desktop automation, and AI by building practical tools.
+Aspiring data scientist building foundations in Python, statistics, and machine learning.
 
-## Featured project
-[J.A.R.V.I.S.](https://github.com/sazaan689-blip/J.A.R.V.I.S) — a Python desktop assistant built with CustomTkinter, voice-triggered workflows, and generative AI APIs.
+## Learning focus
+- Python for data analysis
+- Statistics and exploratory data analysis
+- Machine learning fundamentals
 
-## Interests
-- Python desktop apps
-- Task automation
-- Voice interfaces and AI integrations
+## Exploratory project
+[J.A.R.V.I.S.](https://github.com/sazaan689-blip/J.A.R.V.I.S) — a personal Python desktop project exploring task automation, voice-triggered workflows, and generative AI APIs.
